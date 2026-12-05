@@ -1,5 +1,4 @@
-# Method Overriding in Python: 
-
+# Method Overriding in Python: When a child class and a parent class have methods with the same name, it is known as method overriding. In this case, the method in the child class overrides the method in the parent class.
 
 
 class Animal:
