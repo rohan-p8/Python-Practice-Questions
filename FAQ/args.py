@@ -1,6 +1,5 @@
 def add_no(*args):
     total = 0
-    print(type(args))
     for num in args:
         total += num
     return total
