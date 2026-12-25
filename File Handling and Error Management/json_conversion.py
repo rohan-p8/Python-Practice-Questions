@@ -3,7 +3,7 @@ import json
 student = {
     "name" : "Rohan",
     "age" : 23,
-    "Course" : "Python",
+    "course" : "Python",
 }
 # print(type(student))
 
