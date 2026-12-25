@@ -4,13 +4,13 @@ def division(a, b):
         result = a / b
 
     except ZeroDivisionError:
-        print("Division by zero error!!!")
+        return "Cannot divide by zero"
 
     else:
-        print(f"{a} / {b}: {result}")
+        return result
 
     finally:
-        print("Handled zero division error")
+        print("Division operation completed")
 
 division(10, 2)
 division(10, 0)
